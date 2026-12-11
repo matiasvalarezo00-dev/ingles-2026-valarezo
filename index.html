@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Path A1–A2</title>
+<meta name="claude:search" content="App de estudio de inglés nivel A1 a A2 para hispanohablantes. Incluye lecciones de gramática, vocabulario por categorías (verbos, sustantivos, adjetivos) y una prueba de práctica por cada sección. Se parece a Duolingo o a un cuaderno de estudio.">
+<style>
+:root{--ink:#142b3a;--mut:#657888;--bg:#f3f6fa;--card:#fff;--line:#e3eaf0;--g:#137b70;--soft:#edf5f2;--ok:#1b8a4b;--bad:#c0392b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eef4;--mut:#9fb2c0;--bg:#0f1a22;--card:#16252f;--line:#26394a;--g:#2fb5a5;--soft:#1b3340;--ok:#4cc27a;--bad:#ef7b6d}}
+:root[data-theme="dark"]{--ink:#e6eef4;--mut:#9fb2c0;--bg:#0f1a22;--card:#16252f;--line:#26394a;--g:#2fb5a5;--soft:#1b3340;--ok:#4cc27a;--bad:#ef7b6d}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:16px 16px 90px}
+h1{margin:4px 0;font-size:28px}.mut{color:var(--mut)}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav button,.b,select,input,textarea{font:inherit;border-radius:10px;border:1px solid var(--line);padding:9px 14px;background:var(--card);color:var(--ink)}
+nav button.on,.b.p{background:var(--g);color:#fff;border-color:var(--g)}
+button{cursor:pointer}.b{margin:4px 6px 4px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0}
+.hero{background:linear-gradient(115deg,#123e45,#176f68);color:#fff;border-radius:18px;padding:24px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.stat strong{display:block;font-size:26px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--mut)}
+details summary{cursor:pointer;font-weight:600}
+.ex{background:var(--soft);border-radius:10px;padding:10px;margin:8px 0}
+.o{display:block;width:100%;text-align:left;margin:6px 0}
+.o.ok{border-color:var(--ok);color:var(--ok);font-weight:700}.o.bad{border-color:var(--bad);color:var(--bad)}
+textarea,input{width:100%}
+</style></head><body><main>
+<p class="mut" style="margin:0">TU ESPACIO DE APRENDIZAJE</p><h1>English Path A1–A2</h1>
+<nav id="nav"></nav><div id="v"></div></main>
+<script>
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5),P=s=>s.split("|").map(x=>x.split("="));
+let st={done:[],best:{},qs:[],xp:0,days:[]};
+try{st={...st,...JSON.parse(localStorage.getItem("ep2")||"{}")}}catch(e){}
+const save=()=>{try{localStorage.setItem("ep2",JSON.stringify(st))}catch(e){}};
+const dbl=/^(stop|plan|chat|shop|prefer|drop|jog)$/;
+function past(v){if(dbl.test(v))return v+v.at(-1)+"ed";if(v.endsWith("e"))return v+"d";if(/[^aeiou]y$/.test(v))return v.slice(0,-1)+"ied";return v+"ed"}
+const reg=P("accept=aceptar|add=añadir|agree=estar de acuerdo|answer=responder|arrive=llegar|ask=preguntar|borrow=pedir prestado|call=llamar|carry=llevar|change=cambiar|check=revisar|chat=charlar|clean=limpiar|climb=subir|close=cerrar|cook=cocinar|cry=llorar|dance=bailar|decide=decidir|download=descargar|enjoy=disfrutar|explain=explicar|finish=terminar|follow=seguir|help=ayudar|hope=esperar (con ilusión)|invite=invitar|jump=saltar|laugh=reír|learn=aprender|listen=escuchar|live=vivir|look=mirar|love=amar|marry=casarse|need=necesitar|open=abrir|paint=pintar|play=jugar|plan=planear|practice=practicar|prefer=preferir|prepare=preparar|rain=llover|remember=recordar|rent=alquilar|repeat=repetir|return=regresar|shop=comprar|smile=sonreír|start=empezar|stay=quedarse|stop=parar|study=estudiar|talk=hablar|travel=viajar|try=intentar|turn=girar|use=usar|visit=visitar|wait=esperar|walk=caminar|want=querer|wash=lavar|watch=ver|work=trabajar|worry=preocuparse").map(([w,m])=>[w,past(w),past(w),m]);
+const irr=P("be=was/were=been=ser, estar|begin=began=begun=empezar|break=broke=broken=romper|bring=brought=brought=traer|build=built=built=construir|buy=bought=bought=comprar|catch=caught=caught=atrapar|choose=chose=chosen=elegir|come=came=come=venir|cost=cost=cost=costar|cut=cut=cut=cortar|do=did=done=hacer|draw=drew=drawn=dibujar|drink=drank=drunk=beber|drive=drove=driven=conducir|eat=ate=eaten=comer|fall=fell=fallen=caer|feel=felt=felt=sentir|find=found=found=encontrar|fly=flew=flown=volar|forget=forgot=forgotten=olvidar|get=got=got=obtener|give=gave=given=dar|go=went=gone=ir|grow=grew=grown=crecer|have=had=had=tener|hear=heard=heard=oír|hide=hid=hidden=esconder|hit=hit=hit=golpear|hold=held=held=sostener|keep=kept=kept=guardar|know=knew=known=saber, conocer|leave=left=left=salir, dejar|lend=lent=lent=prestar|let=let=let=permitir|lose=lost=lost=perder|make=made=made=hacer, fabricar|meet=met=met=conocer, reunirse|pay=paid=paid=pagar|put=put=put=poner|read=read=read=leer|ride=rode=ridden=montar|ring=rang=rung=sonar|run=ran=run=correr|say=said=said=decir|see=saw=seen=ver|sell=sold=sold=vender|send=sent=sent=enviar|sing=sang=sung=cantar|sit=sat=sat=sentarse|sleep=slept=slept=dormir|speak=spoke=spoken=hablar|spend=spent=spent=gastar|stand=stood=stood=estar de pie|swim=swam=swum=nadar|take=took=taken=tomar, llevar|teach=taught=taught=enseñar|tell=told=told=contar, decir|think=thought=thought=pensar|throw=threw=thrown=lanzar|understand=understood=understood=entender|wake=woke=woken=despertar|wear=wore=worn=llevar puesto|win=won=won=ganar|write=wrote=written=escribir");
+const nou=P("address=dirección|advice=consejo|airport=aeropuerto|animal=animal|apartment=apartamento|baby=bebé|bank=banco|beach=playa|bedroom=dormitorio|bird=pájaro|birthday=cumpleaños|boy=niño|brother=hermano|bus=autobús|business=negocio|car=automóvil|child=niño/a|city=ciudad|class=clase|clothes=ropa|coffee=café|college=universidad|colour=color|company=empresa|country=país|cousin=primo/a|customer=cliente|day=día|dinner=cena|doctor=médico|dog=perro|dream=sueño|exam=examen|example=ejemplo|experience=experiencia|family=familia|farm=granja|father=padre|film=película|floor=piso|flower=flor|food=comida|friend=amigo/a|fruit=fruta|game=juego|garden=jardín|girl=niña|grandmother=abuela|health=salud|holiday=vacaciones|homework=deberes|hospital=hospital|hotel=hotel|hour=hora|house=casa|idea=idea|job=trabajo|journey=viaje|kitchen=cocina|language=idioma|lesson=lección|library=biblioteca|lunch=almuerzo|map=mapa|market=mercado|meeting=reunión|money=dinero|month=mes|morning=mañana|mother=madre|music=música|name=nombre|neighbour=vecino/a|news=noticias|night=noche|office=oficina|party=fiesta|passport=pasaporte|people=gente|price=precio|problem=problema|question=pregunta|restaurant=restaurante|river=río|road=camino|school=escuela|sister=hermana|street=calle|student=estudiante|summer=verano|teacher=profesor/a|team=equipo|time=tiempo, hora|town=pueblo|train=tren|trip=viaje|uncle=tío|village=aldea|water=agua|weather=clima|week=semana|weekend=fin de semana|winter=invierno|woman=mujer|work=trabajo|world=mundo|year=año");
+const adj=P("afraid=asustado|angry=enojado|bad=malo|beautiful=hermoso|big=grande|boring=aburrido|busy=ocupado|careful=cuidadoso|cheap=barato|clean=limpio|clever=inteligente|cloudy=nublado|cold=frío|comfortable=cómodo|dangerous=peligroso|dark=oscuro|delicious=delicioso|different=diferente|difficult=difícil|dirty=sucio|dry=seco|early=temprano|easy=fácil|excited=emocionado|expensive=caro|famous=famoso|fast=rápido|favourite=favorito|free=libre, gratis|friendly=amable|full=lleno|funny=gracioso|good=bueno|happy=feliz|healthy=saludable|heavy=pesado|hot=caliente|hungry=hambriento|important=importante|interesting=interesante|kind=amable|late=tarde|lazy=perezoso|little=pequeño|long=largo|lucky=afortunado|modern=moderno|new=nuevo|nice=agradable|noisy=ruidoso|old=viejo|patient=paciente|polite=educado|poor=pobre|popular=popular|quiet=tranquilo|ready=listo|rich=rico|safe=seguro|same=mismo|short=corto, bajo|shy=tímido|sick=enfermo|slow=lento|small=pequeño|strong=fuerte|sunny=soleado|sweet=dulce|tall=alto|thirsty=sediento|tired=cansado|useful=útil|warm=templado|weak=débil|wet=mojado|wonderful=maravilloso|worried=preocupado|wrong=incorrecto|young=joven");
+const thg=P("alarm clock=despertador|backpack=mochila|ball=pelota|bottle=botella|bowl=tazón|box=caja|brush=cepillo|calendar=calendario|camera=cámara|candle=vela|chair=silla|charger=cargador|clock=reloj|coat=abrigo|cup=taza|curtain=cortina|desk=escritorio|dictionary=diccionario|dish=plato|door=puerta|fork=tenedor|fridge=refrigerador|glass=vaso|gloves=guantes|hat=sombrero|headphones=audífonos|key=llave|keyboard=teclado|knife=cuchillo|lamp=lámpara|laptop=computadora portátil|mirror=espejo|newspaper=periódico|notebook=cuaderno|oven=horno|phone=teléfono|pillow=almohada|plate=plato|remote control=control remoto|scissors=tijeras|screen=pantalla|shoes=zapatos|soap=jabón|sofa=sofá|spoon=cuchara|suitcase=maleta|table=mesa|ticket=boleto|towel=toalla|umbrella=paraguas|wallet=billetera|washing machine=lavadora|window=ventana");
+const phr=P("Nice to meet you.=Mucho gusto.|How are you?=¿Cómo estás?|What’s your name?=¿Cómo te llamas?|Where are you from?=¿De dónde eres?|How old are you?=¿Cuántos años tienes?|Can you help me?=¿Puedes ayudarme?|Could you repeat that?=¿Podrías repetir eso?|I don’t understand.=No entiendo.|How much is it?=¿Cuánto cuesta?|Where is the bathroom?=¿Dónde está el baño?|What time is it?=¿Qué hora es?|I’d like a coffee, please.=Quisiera un café, por favor.|See you tomorrow.=Hasta mañana.|Excuse me.=Disculpa.|I’m sorry.=Lo siento.|Thank you very much.=Muchas gracias.|You’re welcome.=De nada.|I’m looking for the station.=Busco la estación.|Turn left at the corner.=Gira a la izquierda en la esquina.|I have a reservation.=Tengo una reserva.|What do you do?=¿A qué te dedicas?|Do you speak Spanish?=¿Hablas español?|Have a nice day!=¡Que tengas un buen día!");
+const adv=P("always=siempre|usually=normalmente|often=a menudo|sometimes=a veces|never=nunca|already=ya|yet=todavía|just=justo ahora|still=todavía|soon=pronto|today=hoy|tomorrow=mañana|yesterday=ayer|now=ahora|then=luego|quickly=rápidamente|slowly=despacio|well=bien|very=muy|too=demasiado|also=también|here=aquí|there=allí|near=cerca|far=lejos|in=en, dentro|on=sobre, en|under=debajo|behind=detrás|between=entre|next to=al lado de|in front of=delante de|opposite=frente a|because=porque|but=pero|and=y|or=o|so=así que|when=cuando|before=antes|after=después");
+const C={reg:["Verbos regulares",reg,["Base","Pasado","Participio","Significado"]],irr:["Verbos irregulares",irr,["Base","Pasado","Participio","Significado"]],nou:["Sustantivos",nou,["Inglés","Español"]],adj:["Adjetivos",adj,["Inglés","Español"]],thg:["Cosas cotidianas",thg,["Inglés","Español"]],phr:["Frases útiles",phr,["Inglés","Español"]],adv:["Adverbios, preposiciones y conectores",adv,["Inglés","Español"]]};
+const L=`A1|Saludos y presentaciones|Saluda, despídete y di tu nombre y país.|Hello, I’m Ana. I’m from Ecuador.
+A1|Alfabeto y deletreo|Pregunta cómo se escribe algo.|How do you spell your name? A-N-A.
+A1|Pronombres y verbo be|am / is / are para identidad, edad y estados.|I am a student. She is 12. They are happy.
+A1|Artículos y plurales|a/an, the; plurales con -s/-es, -ies; children, people.|a book, an apple, two classes
+A1|Posesivos|my, your, his, her, its, our, their; ’s para pertenencia.|This is my sister’s bag.
+A1|Demostrativos|this/these (cerca), that/those (lejos).|This is my phone. Those are your shoes.
+A1|There is / there are|Di qué hay en un lugar.|There is a park. Is there a bank?
+A1|Have got / have|Posesiones y familia.|I have a brother. She has got a bike.
+A1|Presente simple|Rutinas; -s en he/she/it; adverbios de frecuencia.|I study every day. He works at a hotel.
+A1|Do / does: preguntas y negativas|do/does + sujeto + verbo base.|Do you like tea? She doesn’t drive.
+A1|Imperativos|Verbo base; don’t para prohibir.|Turn left. Please sit down. Don’t run.
+A1|Can / can’t|Habilidad y permiso.|I can swim. Can you help me?
+A1|Preguntas con wh-|what, where, when, who, why, how.|Where do you live? What time is it?
+A1|Números, fechas y hora|at + hora, on + día, in + mes.|It’s quarter past eight. My birthday is on May 4th.
+A1|Familia y descripción|Adjetivos con be y have.|My aunt is friendly. She has long hair.
+A1|Preposiciones de lugar|in, on, under, behind, between, next to.|The keys are under the table.
+A1|Cantidades|much/many, some/any, a lot of.|How many apples? How much water?
+A1|Presente continuo|be + verbo-ing para ahora.|She is reading. We are having lunch.
+A1|Pasado de be|was/were.|I was at home. Were you late?
+A1|Pasado simple regular|verbo + -ed; did + base.|We watched a film yesterday.
+A1|Pasado simple irregular|go→went, eat→ate…|I went home and ate dinner.
+A1|Futuro con going to|am/is/are + going to + base.|We’re going to study tonight.
+A2|Comparativos y superlativos|-er/more … than; the -est/the most.|The bus is cheaper than a taxi. It’s the best café.
+A2|Adverbios de modo|Adjetivo + -ly; good→well.|She speaks slowly.
+A2|Contables e incontables|few/little, enough.|A few eggs, a little milk.
+A2|Some, any, no y compuestos|something, anyone, nothing.|I didn’t see anyone.
+A2|Must, should, have to|Obligación, consejo, falta de obligación.|You must wear a helmet. You should rest.
+A2|Infinitivo y gerundio|enjoy + -ing; want + to.|I enjoy cooking. She wants to travel.
+A2|Presente perfecto|have/has + participio; ever, never, just, already, yet.|I have visited Lima.
+A2|Pasado simple vs presente perfecto|Fecha terminada vs experiencia.|I went in 2024. I have been there twice.
+A2|Pasado continuo|was/were + -ing; when / while.|I was cooking when you called.
+A2|Primer condicional|if + presente, will + base.|If it rains, we’ll stay home.
+A2|Pronombres objeto y reflexivos|me, him, them; myself, himself.|She called me. He taught himself.
+A2|Pronunciación|-s: /s/ /z/ /ɪz/; -ed: /t/ /d/ /ɪd/; ship vs sheep.|Practise: ship / sheep.
+A2|Viajar, comprar y pedir ayuda|Could I…? Could you…?|Could I have a return ticket, please?
+A2|Leer, escribir, escuchar y hablar|Lee para la idea principal; escribe 5–8 frases.|Write a short message to a friend.`.split("\n").map(x=>x.split("|"));
+const G=`a1|She ___ to school every day.|go|goes|going|1|He/she/it lleva -s.
+a1|___ you like coffee?|Does|Do|Are|1|Con you: Do.
+a1|I ___ a student.|is|am|are|1|I am.
+a1|They ___ happy.|is|am|are|2|They are.
+a1|We ___ a film yesterday.|watch|watched|watches|1|Pasado regular: -ed.
+a1|He ___ home last night.|go|went|goed|1|go → went.
+a1|There ___ two windows.|is|are|am|1|Plural: there are.
+a1|I’m ___ now.|study|studying|studies|1|Presente continuo: be + -ing.
+a1|___ is my brother. (cerca)|This|These|Those|0|Singular cercano: this.
+a1|The keys are ___ the table.|under|at|to|0|under = debajo de.
+a1|I get up ___ seven.|on|in|at|2|at + hora.
+a1|How ___ water do you need?|many|much|any|1|Agua es incontable: much.
+a1|I ___ swim.|can|cans|am can|0|can no cambia.
+a1|I’m ___ to travel tomorrow.|going|go|goes|0|be going to + verbo.
+a2|This bag is ___ than mine.|cheap|cheaper|cheapest|1|Comparativo + than.
+a2|It is the ___ café in town.|good|better|best|2|Superlativo: the best.
+a2|Rule: you ___ wear a helmet.|must|may|doesn’t|0|Must = obligación.
+a2|I enjoy ___ songs.|to listen|listen|listening to|2|Enjoy + -ing.
+a2|If it rains, we ___ at home.|stay|will stay|stayed|1|if + presente, will + base.
+a2|I have ___ been to Paris. (nunca)|ever|never|yesterday|1|Never = nunca.
+a2|She ___ cooking when I called.|was|were|is|0|Pasado continuo: was + -ing.
+a2|I ___ to Lima in 2024.|have been|went|go|1|Fecha terminada: pasado simple.
+a2|She speaks ___.|slow|slowly|slows|1|Adverbio: slowly.
+a2|You look tired. You ___ rest.|should|can’t|were|0|Should = consejo.
+a2|She called ___ yesterday.|I|my|me|2|Pronombre objeto: me.
+a2|I have ___ finished. (ya)|already|ago|tomorrow|0|Already = ya.`.split("\n").map(x=>x.split("|"));
+G.push(...`aux|She ___ like pizza. (negativa)|don’t|doesn’t|isn’t|1|He/she/it + doesn’t + base.
+aux|I ___ seen that film. (ya la vi)|am|do|have|2|Presente perfecto: have + participio.
+aux|You ___ smoke here. (prohibido)|mustn’t|don’t have to|may|0|mustn’t = prohibición.
+aux|It ___ rain later. (quizá)|might|does|is|0|might = posibilidad.
+aux|___ I sit here? (permiso)|Could|Does|Are|0|Could/Can piden permiso.
+aux|I ___ call you tomorrow.|will|do|am|0|will + base = futuro.
+aux|They ___ working now.|do|are|have|1|Presente continuo: are + -ing.
+aux|After can, use:|to + verbo|verbo base|verbo + -s|1|Modales + verbo base.
+pre|___ do you live?|Where|Who|Does|0|Where = dónde.
+pre|___ she work here?|Do|Does|Is|1|She → Does.
+pre|___ you go to school yesterday?|Do|Are|Did|2|Pasado: Did + base.
+pre|Correct question:|Does she works?|Does she work?|Do she work?|1|Does + base, sin -s.
+pre|___ lives next door? (sujeto)|Who|Who does|Where|0|Pregunta al sujeto: sin do.
+pre|___ apples do you need?|How much|How many|How old|1|Contable: how many.
+pre|___ you ever been to Peru?|Did|Have|Are|1|Experiencia: Have you ever…?
+pre|Correct question:|Can you swim?|Do you can swim?|Can you to swim?|0|El modal pasa antes del sujeto.
+vrb|He ___ English. (study)|studys|studies|studyes|1|consonante + y → -ies.
+vrb|She ___ TV. (watch)|watchs|watches|watching|1|-ch → -es.
+vrb|We are ___. (run)|runing|running|runs|1|Dobla la consonante.
+vrb|I ___ yesterday. (stop)|stoped|stopped|stoppt|1|CVC corto: se dobla.
+vrb|She ___ in Lima. (live, ayer)|lived|livd|lifed|0|-e + d.
+vrb|He ___ his homework. (do, pasado)|doed|did|done|1|do → did.
+vrb|They didn’t ___.|went|go|goes|1|didn’t + base.
+vrb|I’m ___ a letter. (write)|writting|writing|writeing|1|Quita la -e.
+con|I like tea ___ I don’t like coffee.|and|but|so|1|but = contraste.
+con|I was tired, ___ I went to bed.|because|so|but|1|so = por eso.
+con|I stayed home ___ it was raining.|because|so|or|0|because = causa.
+con|___ , I get up. Then I have breakfast.|First|However|Although|0|First = secuencia.
+con|___ it was cold, he swam.|Although|Because|Then|0|Although = aunque.
+con|Do you want tea ___ coffee?|and|or|but|1|or = alternativa.
+con|I read ___ I wait.|while|so|unless|0|while = mientras.
+con|___ you study, you will pass.|Unless|If|Because|1|If = condición.`.split("\n").map(x=>x.split("|")));
+const O=`¿Dónde vives?|Where do you live
+¿Puede ella nadar?|Can she swim
+¿Qué hora es?|What time is it
+¿Te gusta el té?|Do you like tea
+¿Fuiste a la escuela ayer?|Did you go to school yesterday
+¿Cuántas manzanas necesitas?|How many apples do you need
+¿Quién vive aquí?|Who lives here
+¿Por qué está ella triste?|Why is she sad
+¿Has estado en Lima?|Have you been to Lima
+¿Va a llover mañana?|Is it going to rain tomorrow
+¿Qué está haciendo él ahora?|What is he doing now
+¿Cuándo empieza la clase?|When does the class start`.split("\n").map(x=>x.split("|"));
+const EX=["a1","a2","aux","pre","vrb","con","ord"],QN={a1:"Gramática A1",a2:"Gramática A2",aux:"Auxiliares",pre:"Formular preguntas",vrb:"Reglas de verbos",con:"Conectores",ord:"Ordenar preguntas"};
+const R=[["Auxiliares (todos)",`<p>Un <b>auxiliar</b> es un verbo de ayuda: forma preguntas, negativas y tiempos.</p><p><b>be</b> (am/is/are, was/were): presente y pasado continuo. <i>She is reading. They were sleeping.</i><br><b>do / does / did</b>: preguntas y negativas del presente y pasado simple. <i>Do you work? She doesn’t work. Did you go?</i><br><b>have / has / had</b>: presente perfecto (+ participio). <i>I have seen it. She has arrived.</i><br><b>will / won’t</b>: futuro. <i>I will call you.</i><br><b>can / could</b>: habilidad, permiso, petición. <i>Can you swim? Could I sit here?</i><br><b>should</b>: consejo. <b>must</b>: obligación. <b>mustn’t</b>: prohibido. <b>don’t have to</b>: no es necesario.<br><b>may / might</b>: posibilidad. <i>It might rain.</i><br><b>would</b>: <i>I’d like a tea.</i></p><div class=ex><b>Regla clave:</b> después de can, will, should, must, may, might, would y do/does/did va siempre el <b>verbo base</b>, sin to y sin -s.</div>`,"aux"],
+["Cómo formular preguntas",`<div class=ex><b>Fórmula:</b> (palabra wh-) + <b>auxiliar</b> + sujeto + verbo base + ?</div><p><b>Sí/No:</b> pon el auxiliar antes del sujeto.<br>You are ready → <i>Are you ready?</i><br>She can swim → <i>Can she swim?</i></p><p><b>Presente simple:</b> Do/Does + sujeto + base. <i>Do you live here? Does he work?</i><br><b>Pasado simple:</b> Did + sujeto + base. <i>Did you eat?</i><br><b>Presente continuo:</b> <i>Is she reading?</i><br><b>Presente perfecto:</b> <i>Have you been there?</i><br><b>Futuro:</b> <i>Will you come? Are you going to come?</i></p><p><b>Wh-:</b> what (qué), where (dónde), when (cuándo), who (quién), why (por qué), which (cuál), whose (de quién), how (cómo), how much/many (cuánto/cuántos), how old, how long, how often.<br><i>Where do you live? Why did she leave? How often do you study?</i></p><p><b>Pregunta sobre el sujeto</b> (sin do): <i>Who lives here? What happened?</i></p><p><b>Respuestas cortas:</b> Yes, I do. / No, she doesn’t. / Yes, I am. / No, I can’t.</p><div class=ex><b>Errores típicos:</b> ✗ Do you can swim → ✓ Can you swim?<br>✗ Does she works → ✓ Does she work?<br>✗ Did you went → ✓ Did you go?</div>`,"pre","ord"],
+["Reglas de los verbos",`<p><b>Presente simple (he/she/it):</b> + s. Con -s, -sh, -ch, -x, -o → <b>-es</b> (watches, goes). Consonante + y → <b>-ies</b> (study → studies). Vocal + y → -s (plays). have → has.</p><p><b>-ing:</b> + ing. Quita la -e (make → making). Dobla la consonante en palabras cortas CVC (run → running, sit → sitting). ie → ying (lie → lying).</p><p><b>Pasado regular -ed:</b> + ed; -e → +d (live → lived); consonante + y → -ied (study → studied); CVC corto se dobla (stop → stopped). Los irregulares se memorizan (go → went).</p><p><b>Estructuras:</b><br>Presente simple: sujeto + base(+s)<br>Presente continuo: am/is/are + -ing<br>Pasado simple: sujeto + pasado<br>Pasado continuo: was/were + -ing<br>Presente perfecto: have/has + participio<br>Futuro: will + base / be going to + base<br>Primer condicional: if + presente, will + base</p><p><b>Negativas:</b> don’t/doesn’t/didn’t + base; isn’t/aren’t/wasn’t; can’t; won’t.</p><p><b>Verbo + verbo:</b> enjoy, like, love + -ing; want, need, plan, hope + to + base.</p>`,"vrb"],
+["Conectores",`<p><b>Sumar:</b> and, also, too, as well. <i>I like tea and coffee.</i><br><b>Contrastar:</b> but, however (formal, con coma), although/though (aunque). <i>It was cold, but we went out.</i><br><b>Causa:</b> because (porque), because of + sustantivo. <i>I stayed home because it rained.</i><br><b>Consecuencia:</b> so (así que). <i>I was tired, so I slept.</i><br><b>Alternativa:</b> or. <i>Tea or coffee?</i><br><b>Secuencia:</b> first, then, next, after that, finally. <i>First I get up, then I eat.</i><br><b>Tiempo:</b> when, while (mientras), before, after, as soon as, until. <i>Call me when you arrive.</i><br><b>Condición:</b> if, unless (a menos que). <i>If it rains, we’ll stay.</i><br><b>Propósito:</b> to / in order to + base. <i>I study to learn English.</i></p>`,"con"]];
+const ld=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function day(){const t=ld(new Date());if(!st.start)st.start=t;if(!st.days.includes(t))st.days.push(t);st.bs=Math.max(st.bs||0,streak());save()}
+function streak(){let n=0,d=new Date();if(!st.days.includes(ld(d)))d.setDate(d.getDate()-1);while(st.days.includes(ld(d))){n++;d.setDate(d.getDate()-1)}return n}
+function ex(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(st)],{type:"application/json"}));a.download="english-path.json";a.click()}
+async function im(e){try{const d=JSON.parse(await e.files[0].text());st={...st,...d};save();render()}catch(x){alert("Archivo no válido")}}
+function ad(j){const x=quiz.items[quiz.i];if(quiz.sel!=null||x.b.includes(j))return;x.b.push(j);render()}
+function rm(j){const x=quiz.items[quiz.i];if(quiz.sel!=null)return;x.b=x.b.filter(y=>y!=j);render()}
+function win(t){t.sc++;st.xp+=10;day()}
+function chk(){const t=quiz,x=t.items[t.i];if(t.sel!=null||!x.b.length)return;t.sel=x.b.map(j=>x.w[j]).join(" ").toLowerCase()==x.a.toLowerCase()?1:0;if(t.sel)win(t);else t.miss.push(x);render()}
+G.push(...`aux|___ you speak English? (pasado)|Do|Did|Does|1|Pasado simple: Did.
+aux|She ___ working. (ahora)|have|is|does|1|is + -ing.
+aux|He ___ finished yet. (negativa)|hasn’t|doesn’t|isn’t|0|has/hasn’t + participio.
+aux|I ___ help you. (puedo)|can|am|do|0|can = poder.
+aux|___ you like some tea? (oferta)|Would|Are|Have|0|Would you like…?
+aux|We ___ go now. (deberíamos)|should|do|are|0|should = consejo.
+aux|She ___ be at home. (quizá)|may|does|has|0|may = posibilidad.
+aux|They ___ here yesterday.|was|were|did|1|were con they.
+aux|I ___ not know.|do|am|have|0|I do not know.
+aux|___ he got a car?|Has|Does|Is|0|have got → Has he got?
+aux|You ___ wear a uniform. (obligación)|has to|have to|must to|1|have to + base.
+aux|He ___ come tomorrow. (no vendrá)|doesn’t|won’t|isn’t|1|won’t = will not.
+con|I like pizza, ___ I don’t like pasta.|but|because|then|0|but = contraste.
+con|She studied hard, ___ she passed.|so|but|or|0|so = consecuencia.
+con|I couldn’t go ___ I was sick.|because|so|and|0|because = causa.
+con|He was tired. ___, he kept working.|However|Because|And|0|However = sin embargo.
+con|Wash your hands ___ you eat.|before|while|unless|0|before = antes de.
+con|Wait here ___ I come back.|until|because|but|0|until = hasta que.
+con|I’ll go ___ it rains. (a menos que)|unless|because|so|0|unless = a menos que.
+con|She studies ___ learn English.|to|for|because|0|to + base = propósito.
+con|___ , we left. (al final)|Finally|Although|Because|0|Finally = finalmente.
+con|It was cheap ___ good.|and|so|because|0|and une ideas.
+con|___ I was young, I lived in Quito.|When|Unless|So|0|When = cuando.`.split("\n").map(x=>x.split("|")));
+const X=(f,n,p,e,r)=>`<div class=ex><b>Forma:</b> ${f}<br><b>Negativa:</b> ${n}<br><b>Pregunta:</b> ${p}<br><b>Más ejemplos:</b> ${e}<br><b>Error común:</b> ${r}</div>`;
+const LX={0:X("Hello/Hi + I’m + nombre. I’m from + país.","—","What’s your name? Where are you from?","Good morning, Good afternoon, Good evening (al llegar), Good night (al despedirse), Bye, See you later.","✗ I am agree → ✓ I agree."),
+2:X("I am · you/we/they are · he/she/it is","I’m not · he isn’t · they aren’t","Am I? Is she? Are you?","I’m 20. She’s from Quito. We’re tired. It’s cold.","✗ I have 20 years → ✓ I am 20."),
+6:X("There is + singular · There are + plural","There isn’t a bank. There aren’t any shops.","Is there a park? Are there any cafés?","There is a bank near here. There are three rooms.","✗ There is two chairs → ✓ There are two chairs."),
+8:X("I/you/we/they + base · he/she/it + base + s/es","I don’t work. She doesn’t work.","Do you work? Does she work?","I wake up at six. He plays football on Sundays. Palabras clave: every day, usually, on Mondays.","✗ She work → ✓ She works. ✗ He don’t → ✓ He doesn’t."),
+9:X("Do/Does + sujeto + base + ?","don’t / doesn’t + base","Do you speak English? Where does she live?","Yes, I do. No, he doesn’t.","✗ Does she works? → ✓ Does she work? (el -s ya está en does)"),
+11:X("can + base (igual para todos)","can’t / cannot + base","Can you help me? Can I come in?","I can cook. She can’t drive.","✗ He cans swim → ✓ He can swim. ✗ I can to swim → ✓ I can swim."),
+12:X("Wh- + auxiliar + sujeto + base","—","What do you want? Who is that? Why are you late?","How old are you? How much is it? Which one?","✗ Where you live? → ✓ Where do you live?"),
+17:X("am/is/are + verbo-ing","am not / isn’t / aren’t + -ing","Are you studying? What is she doing?","I’m studying now. They’re playing. It’s raining.","✗ I am study → ✓ I am studying. Con know, like, want no se usa -ing."),
+19:X("sujeto + verbo-ed (igual para todos)","didn’t + base","Did you watch it? Where did she go?","I worked yesterday. We visited Quito last year. Claves: yesterday, last week, ago, in 2020.","✗ I didn’t watched → ✓ I didn’t watch."),
+21:X("am/is/are + going to + base","isn’t / aren’t going to + base","Are you going to travel? What are they going to do?","I’m going to study tonight. Look at the clouds: it’s going to rain.","✗ I going to eat → ✓ I’m going to eat."),
+22:X("Corto: adj-er than · Largo: more + adj + than · the adj-est / the most + adj","—","Which is cheaper?","big → bigger → the biggest; beautiful → more beautiful; good → better → the best; bad → worse → the worst.","✗ more cheaper → ✓ cheaper."),
+28:X("have/has + participio","haven’t / hasn’t + participio","Have you ever been to Lima? How long have you lived here?","I have lived here for 3 years. She has just left. Have you finished yet?","✗ I have seen him yesterday → ✓ I saw him yesterday."),
+31:X("If + presente simple, will + base","If it doesn’t rain, we won’t stay.","What will you do if it rains?","If you study, you’ll pass. I’ll call you if I have time.","✗ If it will rain → ✓ If it rains.")};
+const A=(t,u,a,n,p,s,e)=>[t,`<p>${u}</p><div class=ex><b>＋</b> ${a}<br><b>－</b> ${n}<br><b>？</b> ${p}<br><b>Respuesta corta:</b> ${s}</div><p><b>Ejemplos:</b> ${e}</p>`];
+const PA=[["Reglas de oro",`<p>1. Después de can, will, should, must, may, might, would: <b>verbo base</b> (sin to, sin -s).<br>2. Solo <b>un</b> auxiliar conjugado por oración: Does she <u>work</u>.<br>3. Pregunta: (wh-) + auxiliar + sujeto + base.<br>4. Negativa: auxiliar + not + base (don’t, doesn’t, didn’t, can’t, won’t).<br>5. Respuesta corta: repite el auxiliar (Yes, I do. / No, she can’t.).</p>`],
+A("be · am / is / are · was / were","Ser/estar, edad, origen, descripciones; base de los tiempos continuos.","I am · you/we/they are · he/she/it is (pasado: was/were)","I’m not · she isn’t · they weren’t","Are you ready? Was he late?","Yes, I am. / No, he wasn’t.","I’m from Quito. They were at home. She is studying."),
+A("do · does · did","Auxiliar de preguntas y negativas en presente y pasado simple.","(no se usa en afirmativas normales)","I don’t like it · she doesn’t know · we didn’t go","Do you live here? Does he work? Did they call?","Yes, I do. / No, she doesn’t. / Yes, we did.","What do you eat? Why did she leave? ✗ Did you went → ✓ Did you go."),
+A("have · has · had","Presente perfecto (experiencias y resultados) y posesión.","I have been · she has finished","I haven’t seen it · he hasn’t come","Have you eaten? Has she called?","Yes, I have. / No, he hasn’t.","I have lived here for two years. Have you ever flown?"),
+A("will · won’t","Futuro: decisiones, promesas y predicciones.","I will help you (I’ll)","I won’t tell anyone","Will you come tomorrow?","Yes, I will. / No, I won’t.","I think it will rain. I’ll call you later."),
+A("can · could","Habilidad, permiso y peticiones.","She can swim · I could run fast as a child","He can’t drive · I couldn’t hear","Can you help me? Could I sit here?","Yes, I can. / No, she can’t.","Could you repeat that, please? (más cortés que can)"),
+A("should · must · have to","Consejo y obligación.","You should rest · You must wear a seatbelt · I have to work","You shouldn’t smoke · You mustn’t park here (prohibido) · I don’t have to go (no es necesario)","Should I call? Do I have to pay?","Yes, you should. / No, you don’t have to.","mustn’t ≠ don’t have to."),
+A("may · might","Posibilidad y permiso formal.","It might rain · She may come","It might not work","May I come in? (formal)","Yes, you may.","He might be late. We may go to Lima."),
+A("would · would like","Cortesía, ofertas y deseos.","I’d like a coffee","I wouldn’t like that","Would you like some tea?","Yes, please. / No, thank you.","I’d like to book a room.")];
+const CB=(t,u,e,r)=>[t,`<p>${u}</p><div class=ex>${e}</div><p><b>Cuidado:</b> ${r}</p>`];
+const PC=[CB("Sumar: and · also · too · as well","and une ideas; also va antes del verbo; too y as well van al final.","I like tea and coffee. I also like juice. I like juice too.","too = también; too much/too big = demasiado."),
+CB("Contrastar: but · however · although","but = pero. However = sin embargo (formal, con coma). Although = aunque (+ oración).","It was cold, but we went out. It was cold. However, we went out. Although it was cold, we went out.","No uses but y although juntos en la misma frase."),
+CB("Causa y consecuencia: because · so","because = porque (causa). so = así que (resultado).","I stayed home because it rained. It rained, so I stayed home.","because of + sustantivo: because of the rain."),
+CB("Secuencia: first · then · next · after that · finally","Ordena pasos de una rutina o una receta.","First I get up. Then I have breakfast. After that I leave. Finally I arrive.","Finally = al final; at last = por fin."),
+CB("Tiempo: when · while · before · after · until · as soon as","when = cuando; while = mientras (acción larga); until = hasta que.","Call me when you arrive. I was cooking while he was studying. Wait until I come.","Después de when/before/until en futuro se usa presente: when I arrive (no will)."),
+CB("Condición: if · unless","if = si; unless = a menos que (= if not).","If it rains, we’ll stay. Unless it rains, we’ll go.","Nunca if + will: ✗ If it will rain → ✓ If it rains."),
+CB("Alternativa y propósito: or · to · in order to","or da opciones; to / in order to + base explica para qué.","Tea or coffee? I study to learn English. I saved money in order to travel.","✗ for learn → ✓ to learn.")];
+function rt(){const T=new Date(ld(new Date())+"T00:00:00"),t0=st.start?new Date(st.start+"T00:00:00"):T,k=Math.round((T-t0)/864e5),M=[...EX,...Object.keys(C)],m=Math.min(k,99);let c="";
+for(let i=0;i<100;i++){const d=new Date(t0);d.setDate(d.getDate()+i);const s=st.days.includes(ld(d));c+=`<div style="text-align:center;border:1px solid var(--line);border-radius:8px;${i==k?"background:var(--soft);":""}"><small class=mut>${i+1}</small><br>${s?"✅":i<k?"❌":i==k?"🎯":"·"}</div>`}
+return`<div class=card><h3>Reto de 100 días</h3><p>Estudia algo cada día (una respuesta correcta o una lección basta). La racha usa tu fecha real: si pasas un día sin estudiar, vuelve a 0.</p><p>🔥 Racha: <b>${streak()}</b> · Mejor: <b>${Math.max(st.bs||0,streak())}</b> · Días estudiados: <b>${st.days.length}</b>/100</p><p>${[7,30,50,100].map(n=>`${Math.max(st.bs||0,streak())>=n?"🏅":"🔒"} ${n} días`).join(" · ")}</p></div><div class=card><b>Misión del día ${m+1}</b><p>Lección: ${L[m%L.length][1]}<br>Prueba: ${qn(M[m%M.length])}</p><button class="b p" onclick="start('${M[m%M.length]}')">Hacer la prueba</button></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px">${c}</div>`}
+let page="home",cat="reg",lv="A1",q="",quiz=null,gi=0;
+const pages=[["home","Inicio"],["les","Lecciones"],["gr","Gramática"],["pa","Auxiliares"],["pc","Conectores"],["reto","Reto 100"],["voc","Vocabulario"],["tests","Pruebas"],["qs","Notas"],["prog","Progreso"]];
+function mk(key){
+ if(key=="ord")return sh(O).slice(0,8).map(x=>({t:"o",q:"Ordena la pregunta: "+x[0],a:x[1],w:sh(x[1].split(" ")),b:[],e:x[1]+"?"}));if(G.some(x=>x[0]==key))return sh(G.filter(x=>x[0]==key)).slice(0,10).map(x=>{const o=x.slice(2,5);return{q:x[1],a:o[+x[5]],o:sh(o),e:x[6]}});
+ const r=C[key][1],i=key=="irr"?1:r[0].length-1;
+ return sh(r).slice(0,10).map(x=>{const a=x[i],d=sh([...new Set(r.map(y=>y[i]))].filter(v=>v!=a)).slice(0,3);
+  return{q:key=="irr"?`Pasado de “${x[0]}”`:key=="phr"?`¿Qué significa “${x[0]}”?`:`¿Qué significa “${x[0]}”?`,a,o:sh([a,...d]),e:`${x[0]} → ${key=="irr"?x[1]+" / "+x[2]+" ("+x[3]+")":x[x.length-1]}`}});
+}
+const qn=k=>QN[k]||C[k][0];
+function start(k,it){quiz={k,n:qn(k),items:it||mk(k),i:0,sc:0,sel:null,miss:[]};render()}
+function pick(j){const t=quiz,x=t.items[t.i];if(t.sel!=null)return;t.sel=j;if(x.o[j]==x.a)win(t);else t.miss.push(x);render()}
+function nx(){const t=quiz;t.i++;t.sel=null;if(t.i>=t.items.length){st.best[t.k]=Math.max(st.best[t.k]||0,Math.round(t.sc/t.items.length*100));save()}render()}
+function qHTML(){const t=quiz,N=t.items.length,p=Math.round(t.sc/N*100);
+if(t.i>=N)return`<div class=card><h2>${t.n}: ${t.sc}/${N} (${p}%)</h2><p>${p>=80?"¡Excelente!":p>=50?"Buen trabajo, repasa los errores.":"Repasa la sección y vuelve a intentarlo."} ⚡${st.xp} XP · 🔥${streak()} días</p>${t.miss.length?`<button class="b p" onclick="start('${t.k}',quiz.miss.map(x=>({...x,b:[]})))">Repasar ${t.miss.length} errores</button>`:""}<button class=b onclick="start('${t.k}')">Nueva prueba</button><button class=b onclick="quiz=null;render()">Salir</button></div>`;
+const x=t.items[t.i],d=t.sel!=null,ok=x.t=="o"?t.sel===1:d&&x.o[t.sel]==x.a;
+const bd=x.t=="o"?`<div class=ex style="min-height:50px">${x.b.map(j=>`<button class=b ${d?"disabled":""} onclick="rm(${j})">${x.w[j]}</button>`).join("")}</div>${x.w.map((w,j)=>x.b.includes(j)?"":`<button class=b ${d?"disabled":""} onclick="ad(${j})">${w}</button>`).join("")}<p>${d?"":`<button class="b p" onclick="chk()">Comprobar</button>`}</p>`:x.o.map((o,j)=>`<button class="b o ${d?(o==x.a?"ok":j==t.sel?"bad":""):""}" ${d?"disabled":""} onclick="pick(${j})">${o}</button>`).join("");
+return`<div class=card><div style="height:8px;background:var(--line);border-radius:8px;margin-bottom:10px"><div style="height:8px;width:${Math.round(t.i/N*100)}%;background:var(--g);border-radius:8px"></div></div><p class=mut>${t.n} · ${t.i+1}/${N} · ⚡${st.xp} · 🔥${streak()}</p><h3>${x.q}</h3>${bd}${d?`<div class=ex><b>${ok?"✅ Correcto":"❌ Incorrecto"}</b> — ${x.e}</div>${x.t=="o"?`<button class=b onclick='speak(${JSON.stringify(x.a)})'>🔊</button>`:""}<button class="b p" onclick="nx()">Siguiente</button>`:""}<p><button class=b onclick="quiz=null;render()">Salir</button></p></div>`}
+function done(i){if(!st.done.includes(i))st.done.push(i);day();render()}
+function speak(t){if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(t);u.lang="en-US";speechSynthesis.speak(u)}}
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function addQ(){const a=$("#qa").value.trim();if(!a)return;st.qs.push({q:a,n:$("#qn").value.trim()});save();render()}
+function render(){
+ $("#nav").innerHTML=pages.map(p=>`<button class="${p[0]==page?"on":""}" onclick="page='${p[0]}';quiz=null;render()">${p[1]}</button>`).join("");
+ let h="";
+ if(quiz)h=qHTML();
+ else if(page=="home"){const tot=Object.keys(st.best).length;
+  h=`<div class=hero><h2 style="margin:0">Construye tu inglés, una lección a la vez.</h2><p>${L.length} lecciones, ${Object.values(C).reduce((a,c)=>a+c[1].length,0)} palabras y frases, y ${EX.length+Object.keys(C).length} pruebas.</p><button class="b p" style="background:#fff;color:#137b70" onclick="page='les';render()">Empezar</button></div>
+  <div class=grid><div class="card stat">Lecciones aprendidas<strong>${st.done.length}/${L.length}</strong></div><div class="card stat">Pruebas hechas<strong>${tot}/${EX.length+Object.keys(C).length}</strong></div><div class="card stat">Preguntas guardadas<strong>${st.qs.length}</strong></div><div class="card stat">XP total<strong>⚡${st.xp}</strong></div><div class="card stat">Racha de estudio<strong>🔥${streak()} días</strong></div></div>`}
+ else if(page=="les"){
+  h=`<p>${["A1","A2"].map(l=>`<button class="b ${l==lv?"p":""}" onclick="lv='${l}';render()">Nivel ${l}</button>`).join("")}<button class=b onclick="start('${lv.toLowerCase()}')">Prueba ${lv}</button></p>`+
+  L.map((x,i)=>x[0]==lv?`<details class=card><summary>${st.done.includes(i)?"✓ ":""}${x[1]}</summary><p>${x[2]}</p><div class=ex><b>Ejemplo:</b> ${x[3]}</div>${LX[i]||""}<div class=ex><b>Práctica guiada</b><br>1. Lee el ejemplo en voz alta 3 veces.<br>2. Cambia una palabra y di una frase nueva.<br>3. Escribe 3 frases tuyas en Notas.<br>4. Confirma con la prueba ${lv}.</div><button class=b onclick="start('${lv.toLowerCase()}')">Prueba ${lv}</button><button class=b onclick='speak(${JSON.stringify(x[3])})'>Escuchar</button><button class="b p" onclick="done(${i})">Marcar como aprendida</button></details>`:"").join("")}
+ else if(page=="voc"){const c=C[cat],rows=c[1].filter(r=>r.join(" ").toLowerCase().includes(q));
+  h=`<p><select onchange="cat=this.value;q='';render()">${Object.keys(C).map(k=>`<option value=${k} ${k==cat?"selected":""}>${C[k][0]} (${C[k][1].length})</option>`).join("")}</select> <button class="b p" onclick="start('${cat}')">Hacer prueba</button></p><input placeholder="Buscar" value="${esc(q)}" oninput="q=this.value.toLowerCase();render();const i=$('input');i.focus();i.setSelectionRange(99,99)"><div class="tw card"><table><tr>${c[2].map(x=>`<th>${x}</th>`).join("")}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>`}
+ else if(page=="pa"||page=="pc"){const a=page=="pa",D=a?PA:PC;h=`<p class=mut>${a?"Todos los auxiliares con forma, negativa, pregunta y ejemplos.":"Los conectores para unir ideas, con ejemplos y errores comunes."}</p><button class="b p" onclick="start('${a?"aux":"con"}')">Prueba de ${a?"auxiliares":"conectores"}</button>`+D.map((x,i)=>`<details class=card ${i==0?"open":""}><summary>${x[0]}</summary>${x[1]}</details>`).join("")}
+else if(page=="reto")h=rt();
+else if(page=="gr"){const s=R[gi];h=`<p><select onchange="gi=+this.value;render()">${R.map((r,i)=>`<option value=${i} ${i==gi?"selected":""}>${r[0]}</option>`).join("")}</select></p><div class=card>${s[1]}</div><button class="b p" onclick="start('${s[2]}')">Prueba: ${QN[s[2]]}</button>${s[3]?`<button class=b onclick="start('${s[3]}')">Ordenar palabras</button>`:""}`}
+else if(page=="prog"){h=`<div class=card><h3>Tu memoria</h3><p>Tu progreso se guarda automáticamente en este dispositivo. Para llevarlo a otro, exporta el archivo e impórtalo allí.</p><button class="b p" onclick="ex()">Exportar</button><label class=b for=imp>Importar</label><input id=imp type=file accept=".json" hidden onchange="im(this)"></div><div class=card><b>Mejores puntajes</b><br>${[...EX,...Object.keys(C)].map(k=>`${qn(k)}: ${st.best[k]!=null?st.best[k]+"%":"—"}`).join("<br>")}</div>`}
+else if(page=="tests"){
+  h=`<p class=mut>Cada prueba tiene 10 preguntas al azar. Se guarda tu mejor puntaje.</p>`+[...EX,...Object.keys(C)].map(k=>`<div class=card style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><b>${qn(k)}</b><br><span class=mut>Mejor: ${st.best[k]!=null?st.best[k]+"%":"—"}</span></div><button class="b p" onclick="start('${k}')">Empezar</button></div>`).join("")}
+ else h=`<div class=card><label>Tu pregunta</label><textarea id=qa rows=2></textarea><label>Respuesta o nota</label><textarea id=qn rows=2></textarea><button class="b p" onclick="addQ()">Guardar</button></div>`+st.qs.map(x=>`<div class=card><b>${esc(x.q)}</b>${x.n?`<p>${esc(x.n)}</p>`:""}</div>`).join("");
+ $("#v").innerHTML=h}
+render();
+</script></body></html>
